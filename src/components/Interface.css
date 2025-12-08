@@ -1,0 +1,221 @@
+.interface {
+  background: var(--bg-light);
+}
+
+.interface-sections {
+  display: flex;
+  flex-direction: column;
+  gap: 80px;
+}
+
+.interface-item {
+  display: grid;
+  grid-template-columns: 1fr 1.2fr;
+  gap: 60px;
+  align-items: center;
+}
+
+.interface-item.reverse {
+  direction: ltr;
+}
+
+.interface-item.reverse .interface-content {
+  direction: rtl;
+  text-align: right;
+}
+
+/* Phone Image */
+.interface-image {
+  display: flex;
+  justify-content: center;
+}
+
+.interface-phone-img {
+  max-width: 240px;
+  width: 100%;
+  height: auto;
+  filter: drop-shadow(0 20px 40px rgba(0, 0, 0, 0.15));
+  transition: transform 0.3s ease;
+}
+
+.interface-phone-img.quran-img {
+  max-width: 310px;
+}
+
+.interface-phone-img.sunnah-img {
+  max-width: 320px;
+}
+
+.interface-phone-img.ahadees-img {
+  max-width: 320px;
+}
+
+.interface-phone-img.ekruku-img {
+  max-width: 420px;
+}
+
+.interface-phone-img.group-img {
+  max-width: 330px;
+}
+
+.interface-item:hover .interface-phone-img {
+  transform: scale(1.02);
+}
+
+/* Legacy styles - keeping for compatibility */
+.screen-body {
+  padding: 20px;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.screen-card {
+  background: white;
+  padding: 16px;
+  border-radius: 12px;
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  border: 1px solid;
+}
+
+.card-dot {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+}
+
+.card-lines {
+  flex: 1;
+}
+
+.line {
+  height: 8px;
+  background: #eee;
+  border-radius: 4px;
+  margin-bottom: 8px;
+}
+
+.line.short {
+  width: 60%;
+  margin-bottom: 0;
+}
+
+.screen-features {
+  display: flex;
+  gap: 8px;
+  margin-top: auto;
+  flex-wrap: wrap;
+}
+
+.mini-feat {
+  padding: 8px 14px;
+  border-radius: 20px;
+  font-size: 0.8rem;
+  font-weight: 500;
+}
+
+.phone-deco {
+  position: absolute;
+  width: 200px;
+  height: 200px;
+  border-radius: 50%;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  z-index: -1;
+}
+
+/* Content */
+.interface-content {
+  padding: 20px 0;
+}
+
+.content-icon {
+  width: 64px;
+  height: 64px;
+  border-radius: var(--radius-lg);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 24px;
+}
+
+.interface-content h3 {
+  font-size: 1.6rem;
+  color: var(--text-dark);
+  margin-bottom: 16px;
+}
+
+.interface-content p {
+  font-size: 1.05rem;
+  line-height: 2;
+  color: var(--text-medium);
+  margin-bottom: 24px;
+}
+
+.feature-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.feature-tag {
+  padding: 8px 16px;
+  border-radius: 20px;
+  font-size: 0.9rem;
+  font-weight: 500;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .interface-item,
+  .interface-item.reverse {
+    grid-template-columns: 1fr;
+    gap: 40px;
+    direction: rtl;
+  }
+
+  .interface-item.reverse .interface-content {
+    order: 2;
+  }
+
+  .interface-image {
+    order: 1;
+  }
+
+  .interface-content {
+    order: 2;
+    text-align: center;
+  }
+
+  .content-icon {
+    margin: 0 auto 24px;
+  }
+
+  .feature-tags {
+    justify-content: center;
+  }
+
+  .interface-sections {
+    gap: 60px;
+  }
+}
+
+@media (max-width: 600px) {
+  .phone-body {
+    width: 220px;
+    height: 440px;
+  }
+
+  .interface-content h3 {
+    font-size: 1.4rem;
+  }
+
+  .content-icon {
+    width: 56px;
+    height: 56px;
+  }
+}

@@ -1,0 +1,30 @@
+/* Terms page uses same styles as Privacy Policy */
+/* Additional styles for Terms page */
+
+.additional-terms {
+  max-width: 800px;
+  margin: 50px auto;
+  background: linear-gradient(135deg, var(--secondary-light) 0%, rgba(250, 170, 23, 0.15) 100%);
+  border-radius: var(--radius-lg);
+  padding: 30px;
+  border-right: 4px solid var(--secondary);
+}
+
+.additional-terms h3 {
+  color: var(--text-dark);
+  font-size: 1.2rem;
+  margin-bottom: 12px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.additional-terms h3::before {
+  content: '⚠️';
+}
+
+.additional-terms p {
+  color: var(--text-medium);
+  line-height: 2;
+  margin: 0;
+}
