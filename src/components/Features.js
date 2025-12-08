@@ -12,7 +12,7 @@ const Features = () => {
     },
     {
       icon: <Bell size={32} />,
-      title: 'ریمائنڈر',
+      title: 'یادہانی',
       description: 'نماز اور عبادت کے لیے اپنی مرضی کے مطابق یاد دہانی لگائیں',
       color: '#1A9286'
     },
@@ -42,7 +42,7 @@ const Features = () => {
     },
     {
       icon: <Clock size={32} />,
-      title: 'نماز کے اوقات',
+      title: 'نماز کی تفصیل',
       description: 'آپ کے مقام کے مطابق نماز کے درست اوقات',
       color: '#F39C12'
     },

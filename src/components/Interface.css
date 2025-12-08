@@ -8,11 +8,35 @@
   gap: 80px;
 }
 
+.main-interface-display {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 40px;
+}
+
+.interface-banner-container {
+  display: flex;
+  justify-content: center;
+  width: 100%;
+}
+
+.interface-banner-img {
+  max-width: 900px;
+  width: 100%;
+  height: auto;
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-md);
+  transition: transform 0.3s ease;
+}
+
+.interface-banner-img:hover {
+  transform: scale(1.02);
+  box-shadow: var(--shadow-lg);
+}
+
 .interface-item {
-  display: grid;
-  grid-template-columns: 1fr 1.2fr;
-  gap: 60px;
-  align-items: center;
+  /* Legacy styles for reference or fallback */
+  display: none; 
 }
 
 .interface-item.reverse {

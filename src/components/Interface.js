@@ -1,26 +1,22 @@
 import React from 'react';
 import { Sparkles, BookOpen, Sun, Heart, BookMarked, Clock, Users, MessageCircle } from 'lucide-react';
 import HomeImage from '../assets/images/Home.png';
-import AjKiQimtiBath from '../assets/images/Aj ki Qimti bath.png';
-import QuranKiTafseel from '../assets/images/Quran ki Tafseel.png';
-import SunatiRasool from '../assets/images/Sunati Rasool.png';
-import AhadeesNabwi from '../assets/images/Ahadees Nabwi.png';
-import QimtiMinuts from '../assets/images/7 Qimiti Minuts.png';
-import EkRuku from '../assets/images/Ek Rukuu.png';
-import GroupImage from '../assets/images/Group.png';
+import Amal1Image from '../assets/AmalApp Interface/Amal - 1.png';
+import Amal2Image from '../assets/AmalApp Interface/Amal - 2.png';
+import Amal3Image from '../assets/AmalApp Interface/Amal - 3.png';
+import Amal4Image from '../assets/AmalApp Interface/Amal - 4.png';
+import Amal5Image from '../assets/AmalApp Interface/Amal - 5.png';
+import Amal6Image from '../assets/AmalApp Interface/Amal - 6.png';
+import Amal7Image from '../assets/AmalApp Interface/Amal - 7.png';
+import Amal8Image from '../assets/AmalApp Interface/Amal - 8.png';
+import Amal9Image from '../assets/AmalApp Interface/Amal - 9.png';
+import Amal10Image from '../assets/AmalApp Interface/Amal - 10.png';
+import Amal11Image from '../assets/AmalApp Interface/Amal - 11.png';
 import './Interface.css';
 
 const Interface = () => {
+  // Sections data is no longer used for rendering, but kept for reference if needed later
   const sections = [
-    {
-      id: 1,
-      title: 'گھر یلو اور دفاتر کی مصروفیات زندگی سے ٹائم نکالیں ۔',
-      description: 'عمل ایپ کا سادہ اور خوبصورت ڈیزائن آپ کو آسانی سے ہر چیز تک رسائی دیتا ہے۔ تمام خصوصیات ایک ہی جگہ پر موجود ہیں۔ کوئی پیچیدگی نہیں، صرف عبادت پر توجہ۔ ہر عمر کے صارفین کے لیے آسان استعمال۔',
-      icon: <Sparkles size={32} />,
-      color: '#1A9286',
-      imagePosition: 'right',
-      features: ['آسان استعمال', 'تمام عمر کے لیے', 'خوبصورت ڈیزائن', 'فوری رسائی']
-    },
     {
       id: 2,
       title: 'اپنے فارغ اوقات کو اللہ کی یاد سے قیمتی بنائیں۔',
@@ -88,13 +84,17 @@ const Interface = () => {
 
   const getImage = (id) => {
     switch(id) {
-      case 2: return AjKiQimtiBath;
-      case 3: return QuranKiTafseel;
-      case 4: return SunatiRasool;
-      case 5: return AhadeesNabwi;
-      case 6: return QimtiMinuts;
-      case 7: return EkRuku;
-      case 8: return GroupImage;
+      case 1: return Amal1Image;
+      case 2: return Amal2Image;
+      case 3: return Amal3Image;
+      case 4: return Amal4Image;
+      case 5: return Amal5Image;
+      case 6: return Amal6Image;
+      case 7: return Amal7Image;
+      case 8: return Amal8Image;
+      case 9: return Amal9Image;
+      case 10: return Amal10Image;
+      case 11: return Amal11Image;
       default: return HomeImage;
     }
   };
@@ -108,39 +108,14 @@ const Interface = () => {
         </div>
 
         <div className="interface-sections">
-          {sections.map((section, index) => (
-            <div 
-              className={`interface-item ${section.imagePosition === 'left' ? 'reverse' : ''}`}
-              key={section.id}
-            >
-              {/* Phone Image */}
-              <div className="interface-image">
-                <img 
-                  src={getImage(section.id)} 
-                  alt={section.title} 
-                  className={`interface-phone-img ${section.id === 3 ? 'quran-img' : ''} ${section.id === 4 ? 'sunnah-img' : ''} ${section.id === 5 ? 'ahadees-img' : ''} ${section.id === 7 ? 'ekruku-img' : ''} ${section.id === 8 ? 'group-img' : ''}`}
-                />
-              </div>
-
-              {/* Text Content */}
-              <div className="interface-content">
-                <div className="content-icon" style={{ background: `${section.color}15`, color: section.color }}>
-                  {section.icon}
-                </div>
-                <h3>{section.title}</h3>
-                <p>{section.description}</p>
-                <div className="feature-tags">
-                  {section.features.map((feat, i) => (
-                    <span 
-                      key={i} 
-                      className="feature-tag"
-                      style={{ background: `${section.color}10`, color: section.color }}
-                    >
-                      {feat}
-                    </span>
-                  ))}
-                </div>
-              </div>
+          {/* Display all banners vertically */}
+          {[1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11].map((id) => (
+            <div key={id} className="interface-banner-container">
+              <img 
+                src={getImage(id)} 
+                alt={`Feature ${id}`} 
+                className="interface-banner-img" 
+              />
             </div>
           ))}
         </div>
