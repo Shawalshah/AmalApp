@@ -67,6 +67,8 @@
   color: var(--text-dark);
   background: var(--bg-white);
   transition: var(--transition);
+  text-align: right; /* Ensure text is right-aligned */
+  direction: rtl;    /* Ensure direction is right-to-left */
 }
 
 .form-group input:focus,

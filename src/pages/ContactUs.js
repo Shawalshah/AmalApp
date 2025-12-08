@@ -134,7 +134,6 @@ const ContactUs = () => {
                       value={formData.phone}
                       onChange={handleChange}
                       placeholder="اپنا فون نمبر لکھیں"
-                      dir="ltr"
                     />
                   </div>
 
@@ -185,7 +184,7 @@ const ContactUs = () => {
                     <div className="card-content">
                       <h4>{info.title}</h4>
                       {info.link ? (
-                        <a href={info.link}>{info.value}</a>
+                        <a href={info.link} style={{ direction: 'ltr', display: 'inline-block', unicodeBidi: 'embed' }}>{info.value}</a>
                       ) : (
                         <span>{info.value}</span>
                       )}

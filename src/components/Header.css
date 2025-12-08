@@ -155,6 +155,26 @@
     border-bottom: none;
   }
 
+  /* Fix for Mobile CTA Button */
+  .nav-links .nav-cta-mobile {
+    border-bottom: none;
+    margin-top: 20px;
+    width: 100%;
+  }
+
+  .nav-links .nav-cta-mobile .btn {
+    width: 100%;
+    justify-content: center;
+    color: white !important; /* Force white text */
+    padding: 12px 20px;
+    display: flex; /* Ensure flex for centering */
+  }
+
+  /* Remove the underline effect from the button */
+  .nav-links .nav-cta-mobile .btn::after {
+    display: none !important;
+  }
+
   .nav-links a {
     display: block;
     padding: 16px 0;
