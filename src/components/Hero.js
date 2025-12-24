@@ -1,9 +1,34 @@
-import React from 'react';
-import { Download, Play } from 'lucide-react';
-import HeroImage from '../assets/images/Amal - Hero Section.png';
+import React, { useState } from 'react';
+import { Grid3X3, ChevronLeft, ChevronRight } from 'lucide-react';
 import './Hero.css';
+import './Interface.css';
 
 const Hero = () => {
+  const [activeIndex, setActiveIndex] = useState(0);
+  const [showAll, setShowAll] = useState(false);
+
+  const images = [
+    { src: '/images/interface/Amal - 1.png', title: 'ہوم اسکرین' },
+    { src: '/images/interface/Amal - 2.png', title: 'روزانہ کا پیغام' },
+    { src: '/images/interface/Amal - 3.png', title: 'قرآن پاک' },
+    { src: '/images/interface/Amal - 4.png', title: 'سنت نبوی' },
+    { src: '/images/interface/Amal - 5.png', title: 'احادیث مبارکہ' },
+    { src: '/images/interface/Amal - 6.png', title: '7 منٹ عبادت' },
+    { src: '/images/interface/Amal - 7.png', title: 'ایک رکوع' },
+    { src: '/images/interface/Amal - 8.png', title: 'گروپ' },
+    { src: '/images/interface/Amal - 9.png', title: 'پروفائل' },
+    { src: '/images/interface/Amal - 10.png', title: 'ترتیبات' },
+    { src: '/images/interface/Amal - 11.png', title: 'مزید' },
+  ];
+
+  const nextSlide = () => {
+    setActiveIndex((prev) => (prev + 1) % images.length);
+  };
+
+  const prevSlide = () => {
+    setActiveIndex((prev) => (prev - 1 + images.length) % images.length);
+  };
+
   return (
     <section className="hero">
       {/* Background Pattern */}
@@ -13,41 +38,70 @@ const Hero = () => {
       </div>
 
       <div className="container">
-        <div className="hero-content">
-          {/* Hero Image - Left Side */}
-          <div className="hero-image">
-            <div className="phone-mockup">
-              <img src={HeroImage} alt="عمل ایپ" className="hero-main-img" />
-            </div>
-          </div>
-
-          {/* Text Content - Right Side */}
-          <div className="hero-text">
-            <div className="hero-badge">
-              <span className="badge-icon">☪</span>
-              <span>اسلامی طرز زندگی کا ساتھی</span>
-            </div>
-            
-            <h1 className="hero-title">
-              آج کا دن <span className="highlight">آج کا عمل</span>
-            </h1>
-            
-            <p className="hero-subtitle">
-              قرآن پاک، احادیث مبارکہ، دعائیں اور رہنمائی سیشنز کے ساتھ ایک پرسکون اسلامی معمول۔ اپنے آپ کو اور اپنے خاندان کو عبادت کی عادت دلائیں۔
-            </p>
-
-            <div className="hero-cta">
-              <a href="#download" className="btn btn-primary btn-lg">
-                <Download size={20} />
-                ابھی ڈاؤن لوڈ کریں
-              </a>
-              <a href="#features" className="btn btn-outline btn-lg">
-                <Play size={20} />
-                مزید جانیں
-              </a>
-            </div>
-          </div>
+        {/* Toggle Button */}
+        <div className="gallery-toggle">
+          <button 
+            className={`toggle-btn ${!showAll ? 'active' : ''}`}
+            onClick={() => setShowAll(false)}
+          >
+            گیلری ویو
+          </button>
+          <button 
+            className={`toggle-btn ${showAll ? 'active' : ''}`}
+            onClick={() => setShowAll(true)}
+          >
+            <Grid3X3 size={18} />
+            سب دیکھیں
+          </button>
         </div>
+
+        {!showAll ? (
+          <>
+            {/* Carousel View */}
+            <div className="gallery-carousel-wrapper">
+              <button className="nav-btn nav-prev" onClick={prevSlide}>
+                <ChevronRight size={28} />
+              </button>
+
+              <div className="gallery-carousel">
+                <div className="gallery-card-single">
+                  <img src={images[activeIndex].src} alt={images[activeIndex].title} loading="lazy" />
+                </div>
+              </div>
+
+              <button className="nav-btn nav-next" onClick={nextSlide}>
+                <ChevronLeft size={28} />
+              </button>
+            </div>
+
+            {/* Dots */}
+            <div className="gallery-dots">
+              {images.map((_, index) => (
+                <button
+                  key={index}
+                  className={`gallery-dot ${index === activeIndex ? 'active' : ''}`}
+                  onClick={() => setActiveIndex(index)}
+                />
+              ))}
+            </div>
+          </>
+        ) : (
+          /* Grid View - Show All */
+          <div className="gallery-grid-view">
+            {images.map((image, index) => (
+              <div 
+                key={index} 
+                className="grid-item"
+                onClick={() => {
+                  setActiveIndex(index);
+                  setShowAll(false);
+                }}
+              >
+                <img src={image.src} alt={image.title} loading="lazy" />
+              </div>
+            ))}
+          </div>
+        )}
       </div>
 
       {/* Wave Bottom */}

@@ -130,8 +130,8 @@ const TermsConditions = () => {
           <div className="contact-box">
             <h3>سوالات؟</h3>
             <p>اگر آپ کے شرائط و ضوابط کے بارے میں کوئی سوالات ہیں تو براہ کرم ہم سے رابطہ کریں۔</p>
-            <a href="mailto:legal@amalapp.pk" className="contact-email">
-              legal@amalapp.pk
+            <a href="mailto:legal@amalapp.xyz" className="contact-email">
+              legal@amalapp.xyz
             </a>
           </div>
         </div>

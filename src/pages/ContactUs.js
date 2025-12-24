@@ -36,8 +36,8 @@ const ContactUs = () => {
     {
       icon: <Mail size={24} />,
       title: 'ای میل',
-      value: 'info@amalapp.pk',
-      link: 'mailto:info@amalapp.pk'
+      value: 'info@amalapp.xyz',
+      link: 'mailto:info@amalapp.xyz'
     },
     {
       icon: <Phone size={24} />,
@@ -49,12 +49,6 @@ const ContactUs = () => {
       icon: <MapPin size={24} />,
       title: 'پتہ',
       value: 'لاہور، پاکستان',
-      link: null
-    },
-    {
-      icon: <Clock size={24} />,
-      title: 'اوقات کار',
-      value: 'پیر - جمعہ: 9 صبح - 6 شام',
       link: null
     }
   ];
@@ -191,18 +185,6 @@ const ContactUs = () => {
                     </div>
                   </div>
                 ))}
-              </div>
-
-              {/* Social/Additional Info */}
-              <div className="additional-info">
-                <h3>ہماری کمیونٹی سے جڑیں</h3>
-                <p>
-                  عمل ایپ کے بارے میں تازہ ترین خبریں اور اپ ڈیٹس حاصل کرنے کے لیے ہمارے ساتھ جڑے رہیں۔
-                </p>
-                <div className="social-note">
-                  <div className="note-icon">💡</div>
-                  <span>ہم عام طور پر 24 گھنٹے کے اندر جواب دیتے ہیں</span>
-                </div>
               </div>
             </div>
           </div>

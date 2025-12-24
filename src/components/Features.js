@@ -13,7 +13,7 @@ const Features = () => {
     {
       icon: <Bell size={32} />,
       title: 'یادہانی',
-      description: 'نماز اور عبادت کے لیے اپنی مرضی کے مطابق یاد دہانی لگائیں',
+      description: 'عمل ایپ استعمال کرنے کے لیے بروقت یاد دہانیاں لگائیں',
       color: '#1A9286'
     },
     {
@@ -25,31 +25,31 @@ const Features = () => {
     {
       icon: <MessageCircle size={32} />,
       title: 'دعائیں',
-      description: 'روزمرہ زندگی کی اہم دعائیں ترجمے کے ساتھ',
+      description: 'روز کی ایک دعا یاد کریں',
       color: '#9B59B6'
     },
     {
       icon: <BookMarked size={32} />,
       title: 'احادیث نبوی',
-      description: 'رسول اللہ ﷺ کی احادیث مبارکہ کا مجموعہ',
+      description: 'روز کی ایک حدیث یاد کریں',
       color: '#3498DB'
     },
     {
       icon: <Moon size={32} />,
-      title: 'ایک رکوع',
-      description: 'قرآن پاک کا ایک رکوع روزانہ پڑھیں',
+      title: 'ایک دن ایک رکوع',
+      description: 'روز قرآن کے ایک رکوع کا ترجمہ پڑھیں اور اپنا جائزہ لیں',
       color: '#1ABC9C'
     },
     {
       icon: <Clock size={32} />,
-      title: 'نماز کی تفصیل',
-      description: 'آپ کے مقام کے مطابق نماز کے درست اوقات',
+      title: 'نماز سمجھیں',
+      description: 'نماز کے ترجمے کو سمجھ کر پڑھیں اور خشوع پیدا کریں',
       color: '#F39C12'
     },
     {
       icon: <Users size={32} />,
       title: 'سنت رسول',
-      description: 'رسول اللہ ﷺ کی سنتوں پر عمل کی رہنمائی',
+      description: 'روز ایک سنت کو اپنے معمول کا حصہ بنائیں',
       color: '#E91E63'
     }
   ];

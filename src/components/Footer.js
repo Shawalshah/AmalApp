@@ -51,7 +51,7 @@ const Footer = () => {
             <ul className="contact-list">
               <li>
                 <Mail size={18} />
-                <span>info@amalapp.pk</span>
+                <span>info@amalapp.xyz</span>
               </li>
               <li>
                 <Phone size={18} />

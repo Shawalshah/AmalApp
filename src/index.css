@@ -142,21 +142,25 @@ img {
 
 .section-title h2 {
   color: var(--primary);
-  margin-bottom: 16px;
+  margin-bottom: 14px;
   position: relative;
   display: inline-block;
+  font-weight: 800;
+  line-height: 1.2;
+  letter-spacing: 0.2px;
 }
 
 .section-title h2::after {
   content: '';
   position: absolute;
-  bottom: -8px;
-  right: 50%;
-  transform: translateX(50%);
-  width: 60px;
-  height: 3px;
+  bottom: -10px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 72px;
+  height: 4px;
   background: var(--secondary);
-  border-radius: 2px;
+  border-radius: 999px;
+  display: none;
 }
 
 .section-title p {

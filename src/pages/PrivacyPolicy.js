@@ -127,8 +127,8 @@ const PrivacyPolicy = () => {
           <div className="contact-box">
             <h3>سوالات؟</h3>
             <p>اگر آپ کے پرائیویسی پالیسی کے بارے میں کوئی سوالات ہیں تو براہ کرم ہم سے رابطہ کریں۔</p>
-            <a href="mailto:privacy@amalapp.pk" className="contact-email">
-              privacy@amalapp.pk
+            <a href="mailto:privacy@amalapp.xyz" className="contact-email">
+              privacy@amalapp.xyz
             </a>
           </div>
         </div>

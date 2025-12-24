@@ -9,7 +9,7 @@
   display: flex;
   justify-content: center;
   gap: 12px;
-  margin-bottom: 50px;
+  margin-bottom: 24px;
 }
 
 .toggle-btn {
@@ -45,8 +45,8 @@
   align-items: center;
   justify-content: center;
   gap: 30px;
-  margin-bottom: 30px;
-  padding: 20px;
+  margin-bottom: 16px;
+  padding: 12px;
 }
 
 /* Navigation Buttons */
@@ -83,13 +83,13 @@
   align-items: center;
   justify-content: center;
   flex: 1;
-  max-width: 700px;
+  max-width: 860px;
 }
 
 /* Single Gallery Card */
 .gallery-card-single {
   width: 100%;
-  max-width: 650px;
+  max-width: 800px;
   border-radius: var(--radius-xl);
   overflow: hidden;
   box-shadow: 0 25px 60px rgba(26, 146, 134, 0.3);

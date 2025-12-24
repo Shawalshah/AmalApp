@@ -1,5 +1,6 @@
 import React from 'react';
 import { Smartphone, Download } from 'lucide-react';
+import Logo from '../assets/images/Logo.png';
 import './DownloadBanner.css';
 
 const DownloadBanner = () => {
@@ -15,14 +16,9 @@ const DownloadBanner = () => {
                   <div className="phone-screen-banner">
                     <div className="screen-content-banner">
                       <div className="app-icon-large">
-                        <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
-                          <circle cx="20" cy="20" r="18" fill="#1A9286"/>
-                          <path d="M20 8L20 32M12 20H28M14 14L26 26M26 14L14 26" stroke="white" strokeWidth="2" strokeLinecap="round"/>
-                          <circle cx="20" cy="20" r="6" fill="#FAAA17"/>
-                        </svg>
+                        <img src={Logo} alt="Amal Logo" className="app-logo-large" />
                       </div>
-                      <div className="app-name-large">عمل ایپ</div>
-                      <div className="app-tagline">7 منٹ کی عبادت</div>
+                      <div className="app-tagline">قیمتی منٹ کی عبادت</div>
                       <div className="download-btn-preview">
                         <Smartphone size={18} />
                         <span>Install</span>
@@ -43,12 +39,8 @@ const DownloadBanner = () => {
               <h2>
                 عمل ایپ ڈاؤن لوڈ کریں
                 <br />
-                <span className="highlight">اپنا روحانی سفر شروع کریں</span>
+                <span className="highlight">عمل کے ساتھ روحانی سفر شروع کریں</span>
               </h2>
-              
-              <p>
-                App Store یا Play Store سے مفت ڈاؤن لوڈ کریں اور آج ہی اپنی عبادت کا سفر شروع کریں۔
-              </p>
 
               <div className="store-buttons-large">
                 <a href="#" className="store-btn-large">
