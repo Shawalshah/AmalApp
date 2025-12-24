@@ -1,11 +1,10 @@
 import React, { useState } from 'react';
-import { Grid3X3, ChevronLeft, ChevronRight } from 'lucide-react';
+import { ChevronLeft, ChevronRight } from 'lucide-react';
 import './Hero.css';
 import './Interface.css';
 
 const Hero = () => {
   const [activeIndex, setActiveIndex] = useState(0);
-  const [showAll, setShowAll] = useState(false);
 
   const images = [
     { src: '/images/interface/Amal - 1.png', title: 'ہوم اسکرین' },
@@ -38,70 +37,33 @@ const Hero = () => {
       </div>
 
       <div className="container">
-        {/* Toggle Button */}
-        <div className="gallery-toggle">
-          <button 
-            className={`toggle-btn ${!showAll ? 'active' : ''}`}
-            onClick={() => setShowAll(false)}
-          >
-            گیلری ویو
+        {/* Carousel View */}
+        <div className="gallery-carousel-wrapper">
+          <button className="nav-btn nav-prev" onClick={prevSlide}>
+            <ChevronRight size={28} />
           </button>
-          <button 
-            className={`toggle-btn ${showAll ? 'active' : ''}`}
-            onClick={() => setShowAll(true)}
-          >
-            <Grid3X3 size={18} />
-            سب دیکھیں
+
+          <div className="gallery-carousel">
+            <div className="gallery-card-single">
+              <img src={images[activeIndex].src} alt={images[activeIndex].title} loading="lazy" />
+            </div>
+          </div>
+
+          <button className="nav-btn nav-next" onClick={nextSlide}>
+            <ChevronLeft size={28} />
           </button>
         </div>
 
-        {!showAll ? (
-          <>
-            {/* Carousel View */}
-            <div className="gallery-carousel-wrapper">
-              <button className="nav-btn nav-prev" onClick={prevSlide}>
-                <ChevronRight size={28} />
-              </button>
-
-              <div className="gallery-carousel">
-                <div className="gallery-card-single">
-                  <img src={images[activeIndex].src} alt={images[activeIndex].title} loading="lazy" />
-                </div>
-              </div>
-
-              <button className="nav-btn nav-next" onClick={nextSlide}>
-                <ChevronLeft size={28} />
-              </button>
-            </div>
-
-            {/* Dots */}
-            <div className="gallery-dots">
-              {images.map((_, index) => (
-                <button
-                  key={index}
-                  className={`gallery-dot ${index === activeIndex ? 'active' : ''}`}
-                  onClick={() => setActiveIndex(index)}
-                />
-              ))}
-            </div>
-          </>
-        ) : (
-          /* Grid View - Show All */
-          <div className="gallery-grid-view">
-            {images.map((image, index) => (
-              <div 
-                key={index} 
-                className="grid-item"
-                onClick={() => {
-                  setActiveIndex(index);
-                  setShowAll(false);
-                }}
-              >
-                <img src={image.src} alt={image.title} loading="lazy" />
-              </div>
-            ))}
-          </div>
-        )}
+        {/* Dots */}
+        <div className="gallery-dots">
+          {images.map((_, index) => (
+            <button
+              key={index}
+              className={`gallery-dot ${index === activeIndex ? 'active' : ''}`}
+              onClick={() => setActiveIndex(index)}
+            />
+          ))}
+        </div>
       </div>
 
       {/* Wave Bottom */}

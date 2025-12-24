@@ -23,8 +23,6 @@ const Header = () => {
 
   const navItems = [
     { path: '/', label: 'ہوم' },
-    { path: '/privacy-policy', label: 'پرائیویسی پالیسی' },
-    { path: '/terms-conditions', label: 'شرائط و ضوابط' },
   ];
 
   return (
