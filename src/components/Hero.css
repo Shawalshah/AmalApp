@@ -327,6 +327,12 @@
   }
 }
 
+@media (max-width: 768px) {
+  .hero {
+    min-height: auto;
+  }
+}
+
 @media (max-width: 600px) {
   .hero {
     padding: 110px 0 80px;

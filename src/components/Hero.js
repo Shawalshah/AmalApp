@@ -64,6 +64,16 @@ const Hero = () => {
             />
           ))}
         </div>
+
+        {/* Mobile Nav Buttons */}
+        <div className="gallery-nav-mobile">
+          <button className="nav-btn" onClick={prevSlide}>
+            <ChevronRight size={22} />
+          </button>
+          <button className="nav-btn" onClick={nextSlide}>
+            <ChevronLeft size={22} />
+          </button>
+        </div>
       </div>
 
       {/* Wave Bottom */}
