@@ -97,13 +97,15 @@
 }
 
 .gallery-card-single:hover {
-  transform: scale(1.02);
+  transform: none;
 }
 
 .gallery-card-single img {
   width: 100%;
   height: auto;
   display: block;
+  image-rendering: -webkit-optimize-contrast;
+  image-rendering: auto;
 }
 
 /* Current Slide Title */
